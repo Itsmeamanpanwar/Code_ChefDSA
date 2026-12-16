@@ -1,20 +1,29 @@
 {
   "codechef": {
-    "solved": 1,
-    "star1": 1,
-    "star2_3": 0,
-    "star4_5": 0,
-    "star6_7": 0,
     "shas": {
       "PYTHPROB054 - What will be the output of the above code Choose the correct option from the following": {
+        "category": "star1",
+        "date": "2026-12-16T11:05:21.489Z",
         "difficulty": "Difficulty: 450",
+        "displayText": "Difficulty: 450",
         "rating": null,
         "stars": "1★",
-        "tier": "Beginner Level",
+        "tier": "Beginner Level"
+      },
+      "PYTHPROB059 - What will be the output of the above code Choose the correct option": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty: 450",
-        "date": "2026-12-16T11:05:21.489Z"
+        "displayText": "Beginner",
+        "date": "2026-12-16T11:35:46.793Z"
       }
-    }
+    },
+    "solved": 2,
+    "star1": 2,
+    "star2_3": 0,
+    "star4_5": 0,
+    "star6_7": 0
   }
 }
