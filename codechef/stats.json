@@ -11,17 +11,26 @@
         "tier": "Beginner Level"
       },
       "PYTHPROB059 - What will be the output of the above code Choose the correct option": {
+        "category": "star1",
+        "date": "2026-12-16T11:35:46.793Z",
         "difficulty": "Beginner",
+        "displayText": "Beginner",
         "rating": null,
         "stars": "1★",
-        "tier": "1★ Beginner Level",
+        "tier": "1★ Beginner Level"
+      },
+      "PYTHPROB069 - Which of the following options correctly uses the print() function to achieve the desired output": {
+        "difficulty": "Difficulty: 650",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-16T11:35:46.793Z"
+        "displayText": "Difficulty: 650",
+        "date": "2026-12-16T11:39:25.105Z"
       }
     },
-    "solved": 2,
-    "star1": 2,
+    "solved": 3,
+    "star1": 3,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
