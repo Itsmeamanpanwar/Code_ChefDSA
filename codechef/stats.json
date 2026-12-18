@@ -1,6 +1,15 @@
 {
   "codechef": {
     "shas": {
+      "DSMNHV14 - DSMNHV14": {
+        "category": "star1",
+        "date": "2026-12-18T10:48:26.953Z",
+        "difficulty": "Difficulty: 450",
+        "displayText": "Difficulty: 450",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
       "PYTHPROB054 - What will be the output of the above code Choose the correct option from the following": {
         "category": "star1",
         "date": "2026-12-16T11:05:21.489Z",
@@ -28,18 +37,18 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
-      "DSMNHV14 - DSMNHV14": {
-        "difficulty": "Difficulty: 450",
+      "DSMNHV19 - DSMNHV19": {
+        "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
-        "tier": "Beginner Level",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty: 450",
-        "date": "2026-12-18T10:48:26.953Z"
+        "displayText": "Beginner",
+        "date": "2026-12-18T11:08:10.379Z"
       }
     },
-    "solved": 4,
-    "star1": 4,
+    "solved": 5,
+    "star1": 5,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
