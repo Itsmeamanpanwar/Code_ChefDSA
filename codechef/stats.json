@@ -10,6 +10,15 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
+      "DSMNHV19 - DSMNHV19": {
+        "category": "star1",
+        "date": "2026-12-18T11:08:10.379Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "PYTHPROB054 - What will be the output of the above code Choose the correct option from the following": {
         "category": "star1",
         "date": "2026-12-16T11:05:21.489Z",
@@ -37,18 +46,18 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
-      "DSMNHV19 - DSMNHV19": {
+      "CVJANS04 - CVJANS04": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-18T11:08:10.379Z"
+        "date": "2026-12-18T11:12:24.739Z"
       }
     },
-    "solved": 5,
-    "star1": 5,
+    "solved": 6,
+    "star1": 6,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
