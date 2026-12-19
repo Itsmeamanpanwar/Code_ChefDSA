@@ -74,17 +74,26 @@
         "tier": "1★ Beginner Level"
       },
       "SHPNXM09 - SHPNXM09": {
+        "category": "star1",
+        "date": "2026-12-18T11:18:16.904Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
+      "SHPNXM24 - SHPNXM24": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-18T11:18:16.904Z"
+        "date": "2026-12-19T13:11:48.692Z"
       }
     },
-    "solved": 9,
-    "star1": 9,
+    "solved": 10,
+    "star1": 10,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
